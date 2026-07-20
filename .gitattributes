@@ -1,2 +1,4 @@
 dist/** filter=lfs diff=lfs merge=lfs -text
+build/التأمين_الصحي_أبو_بكر/التأمين_الصحي_أبو_بكر.pkg filter=lfs diff=lfs merge=lfs -text
+build/نظام_الاقتطاعات/نظام_الاقتطاعات.pkg filter=lfs diff=lfs merge=lfs -text
 build/**/*.pkg filter=lfs diff=lfs merge=lfs -text
